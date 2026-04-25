@@ -1,0 +1,19 @@
+{# subject: ICHN {{ campagne }} — Indemnité Compensatoire de Handicap Naturel #}
+Bonjour,
+
+Votre exploitation située en zone défavorisée est éligible à l'ICHN
+(Indemnité Compensatoire de Handicap Naturel) au titre de la campagne
+{{ campagne }}.
+
+Exploitation : {{ exploitation }}
+Commune      : {{ commune }} ({{ code_postal }})
+PACAGE       : {{ pacage }}
+Chargement déclaré : {{ "%.2f"|format(rng.uniform(0.35, 1.4)) }} UGB/ha
+Surface fourragère retenue : {{ surface_ha }} ha
+Montant ICHN estimé : {{ "%.2f"|format(montant_eur * 0.6) }} €
+
+Le paiement interviendra en deux temps : une avance en octobre, le solde
+au premier trimestre {{ campagne + 1 }}.
+
+Cordialement,
+ASP — Cellule ICHN

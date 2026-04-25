@@ -1,0 +1,22 @@
+{# subject: Notification de contrôle sur place — PACAGE {{ pacage }} #}
+Madame, Monsieur {{ nom }},
+
+Dans le cadre des obligations communautaires de contrôle des aides PAC,
+votre exploitation a été retenue dans l'échantillon {{ campagne }}.
+
+Date prévisionnelle de visite : {{ deadline.strftime("%d/%m/%Y") }}
+Adresse contrôlée : {{ exploitation }}, {{ code_postal }} {{ commune }}
+PACAGE : {{ pacage }}
+
+Le contrôleur prendra contact avec vous 48h à l'avance. Merci de tenir
+à disposition :
+
+  - les registres parcellaires de la campagne ;
+  - le cahier d'épandage à jour ;
+  - les factures d'achat de semences et d'intrants ;
+  - les bordereaux de transport d'animaux le cas échéant.
+
+Le service contrôle reste à votre disposition au {{ telephone }}.
+
+Cordialement,
+Cellule contrôle PAC — DDT(M)

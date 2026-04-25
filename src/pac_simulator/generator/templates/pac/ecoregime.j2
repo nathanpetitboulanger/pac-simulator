@@ -1,0 +1,16 @@
+{# subject: Éco-régime {{ campagne }} — Niveau retenu pour votre exploitation #}
+Madame, Monsieur,
+
+Suite à l'instruction de votre déclaration PAC {{ campagne }}, le niveau
+d'éco-régime retenu pour votre exploitation est le suivant :
+
+Exploitation : {{ exploitation }}
+PACAGE       : {{ pacage }}
+Voie d'accès : {{ ["pratiques", "certification", "éléments favorables à la biodiversité"]|random }}
+Niveau retenu : {{ ["base", "supérieur"]|random }}
+
+Le montant unitaire estimé pour ce niveau est de
+{{ "%.2f"|format(montant_eur / surface_ha / 4) }} €/ha. Le montant
+définitif sera notifié avec le solde des aides.
+
+Service Économie Agricole — DDT {{ departement }}

@@ -1,0 +1,20 @@
+{# subject: Notification DPB — Campagne {{ campagne }} #}
+Bonjour,
+
+La présente notification vous informe du nombre et de la valeur de vos
+Droits à Paiement de Base (DPB) tels qu'ils résultent de la mise à jour
+{{ campagne }}.
+
+Exploitation : {{ exploitation }}
+PACAGE       : {{ pacage }}
+SIRET        : {{ siret }}
+
+Nombre de DPB activés : {{ surface_ha }}
+Valeur unitaire moyenne : {{ "%.2f"|format(montant_eur / surface_ha) }} €
+Montant total estimé  : {{ "%.2f"|format(montant_eur) }} €
+
+En cas de désaccord, vous disposez d'un délai de deux mois à compter de
+la réception de cette notification pour formuler un recours gracieux
+auprès du directeur départemental des territoires.
+
+Service DPB — ASP

@@ -1,0 +1,14 @@
+{# subject: Votre relevé de compte est disponible #}
+Bonjour {{ prenom }} {{ nom }},
+
+Votre relevé de compte du mois précédent est disponible dans votre
+espace client.
+
+Compte : ****{{ rng.randint(1000, 9999) }}
+Solde au {{ today.strftime("%d/%m/%Y") }} : {{ "%.2f"|format(rng.uniform(-300, 8500)) }} €
+
+Pour des raisons de sécurité, ce relevé n'est pas joint à cet e-mail.
+Connectez-vous à votre application bancaire pour le consulter.
+
+Cordialement,
+Votre conseiller

@@ -1,0 +1,18 @@
+{# subject: Aide complémentaire Jeunes Agriculteurs — Décision {{ campagne }} #}
+Bonjour,
+
+Suite à l'instruction de votre demande d'aide complémentaire au revenu
+pour les jeunes agriculteurs (CRJA), la décision suivante a été rendue :
+
+Demandeur : {{ prenom }} {{ nom }}
+PACAGE    : {{ pacage }}
+Décision  : Accord
+Surface primable : {{ surface_ha }} ha (plafond 34 ha)
+Montant annuel prévisionnel : {{ "%.2f"|format(montant_eur * 0.15) }} €
+Durée d'éligibilité restante : {{ rng.randint(1, 5) }} an(s)
+
+Cette aide vous sera versée chaque année avec le solde des aides
+découplées, sous réserve du respect des conditions d'éligibilité.
+
+Cordialement,
+DDT — Service Aides PAC

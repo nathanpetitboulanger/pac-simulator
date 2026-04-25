@@ -1,0 +1,14 @@
+{# subject: Votre facture du mois est disponible #}
+Bonjour,
+
+Votre facture du mois est disponible dans votre espace client.
+
+Référence client : {{ rng.randint(100000, 999999) }}
+Montant prélevé  : {{ "%.2f"|format(rng.uniform(19.99, 89.99)) }} €
+Date du prélèvement : {{ deadline.strftime("%d/%m/%Y") }}
+
+Aucune action n'est nécessaire si vous avez activé le prélèvement
+automatique.
+
+Cordialement,
+Votre opérateur

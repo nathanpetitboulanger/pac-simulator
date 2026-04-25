@@ -1,0 +1,14 @@
+{# subject: Confirmation de votre réservation — {{ commune }} #}
+Bonjour {{ prenom }},
+
+Votre table est confirmée :
+
+  - Restaurant : Le {{ ["Bistrot", "Comptoir", "Jardin", "Relais"]|random }} de {{ commune }}
+  - Date : {{ deadline.strftime("%A %d %B %Y") }}
+  - Heure : {{ rng.randint(19, 21) }}h{{ ["00", "15", "30", "45"]|random }}
+  - Nombre de couverts : {{ rng.randint(2, 8) }}
+
+En cas d'imprévu, merci d'annuler au moins 4h à l'avance.
+
+À très bientôt,
+L'équipe du restaurant

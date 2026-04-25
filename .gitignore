@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local data / runtime artefacts
+data/
+*.db
+*.sqlite
+.env
+
+# Pi / local agent metadata
+.pi/
+.leankg/

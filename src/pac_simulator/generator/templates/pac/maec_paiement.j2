@@ -1,0 +1,17 @@
+{# subject: Paiement MAEC — Campagne {{ campagne }} #}
+Bonjour,
+
+Le paiement de votre Mesure Agro-Environnementale et Climatique (MAEC)
+pour la campagne {{ campagne }} a été effectué.
+
+Bénéficiaire : {{ exploitation }}
+PACAGE       : {{ pacage }}
+Montant versé : {{ "%.2f"|format(montant_eur) }} €
+Date du virement : {{ today.strftime("%d/%m/%Y") }}
+
+Le virement apparaîtra sur votre relevé bancaire sous le libellé
+« ASP MAEC {{ campagne }} ». Le détail du calcul est consultable dans
+votre espace Télépac, rubrique « Paiements ».
+
+Cordialement,
+Agence de Services et de Paiement — Service MAEC

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>PAC Email Simulator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>PAC Email Simulator</h1>
+    <p class="subtitle">Génère un mix de mails PAC et de bruit, et les envoie en SMTP vers une boîte cible.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. SMTP</h2>
+      <div class="grid">
+        <label>Hôte<input id="smtp-host" placeholder="smtp.gmail.com" /></label>
+        <label>Port<input id="smtp-port" type="number" value="587" /></label>
+        <label>Utilisateur<input id="smtp-user" placeholder="vous@gmail.com" /></label>
+        <label>Mot de passe<input id="smtp-pass" type="password" placeholder="app password" /></label>
+        <label class="check"><input id="smtp-starttls" type="checkbox" checked /> STARTTLS (587)</label>
+        <label class="check"><input id="smtp-tls" type="checkbox" /> SMTPS (465)</label>
+      </div>
+      <p class="note">Les identifiants ne sont pas persistés côté serveur.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Simulation</h2>
+      <div class="grid">
+        <label>De (From)<input id="from-email" placeholder="vous@gmail.com" /></label>
+        <label>Cible (To)<input id="target-email" placeholder="classifier@example.com" /></label>
+        <label>Min mails<input id="count-min" type="number" min="1" value="5" /></label>
+        <label>Max mails<input id="count-max" type="number" min="1" value="15" /></label>
+        <label>Ratio PAC : <span id="ratio-out">50</span>%
+          <input id="pac-ratio" type="range" min="0" max="100" value="50" />
+        </label>
+      </div>
+      <button id="run-btn">Lancer la simulation</button>
+      <div id="run-status" class="status"></div>
+    </section>
+
+    <section class="card">
+      <h2>3. Aperçu d'un mail</h2>
+      <div class="grid">
+        <label>Catégorie
+          <select id="preview-category">
+            <option value="pac">PAC</option>
+            <option value="noise">Noise</option>
+          </select>
+        </label>
+        <label>Template (optionnel)
+          <select id="preview-template"><option value="">— aléatoire —</option></select>
+        </label>
+      </div>
+      <button id="preview-btn">Générer un aperçu</button>
+      <article id="preview-out" class="preview"></article>
+    </section>
+
+    <section class="card">
+      <h2>4. Historique</h2>
+      <button id="refresh-jobs">Rafraîchir</button>
+      <div id="jobs"></div>
+    </section>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

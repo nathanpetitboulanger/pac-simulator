@@ -1,0 +1,16 @@
+{# subject: Avis de paiement — Aides découplées {{ campagne }} #}
+Bonjour {{ prenom }} {{ nom }},
+
+L'avance des aides découplées pour la campagne {{ campagne }} a été mise
+en paiement.
+
+PACAGE : {{ pacage }}
+Surface admissible : {{ surface_ha }} ha
+Montant de l'avance (70 %) : {{ "%.2f"|format(montant_eur * 0.7) }} €
+Solde estimé en décembre   : {{ "%.2f"|format(montant_eur * 0.3) }} €
+
+Le détail par dispositif (DPB, paiement redistributif, écorégime,
+paiement JA) est disponible dans votre espace Télépac.
+
+Cordialement,
+ASP — Service Paiements PAC

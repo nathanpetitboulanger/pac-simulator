@@ -1,0 +1,35 @@
+[project]
+name = "pac-simulator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "nathanpetitboulanger", email = "nath39.np@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "aiosmtplib>=5.1.0",
+    "email-validator>=2.3.0",
+    "faker>=40.15.0",
+    "fastapi>=0.136.1",
+    "jinja2>=3.1.6",
+    "pydantic-settings>=2.14.0",
+    "python-multipart>=0.0.26",
+    "sqlmodel>=0.0.38",
+    "uvicorn[standard]>=0.46.0",
+]
+
+[project.scripts]
+pac-simulator = "pac_simulator:main"
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "aiosmtpd>=1.4.6",
+    "httpx>=0.28.1",
+    "pytest>=9.0.3",
+    "pytest-asyncio>=1.3.0",
+]
